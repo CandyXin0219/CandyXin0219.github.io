@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaidi Xin — Homepage</title>
+<meta name="description" content="Personal homepage of Kaidi Xin, undergraduate student at the University of Science and Technology of China.">
+<style>
+  :root {
+    --text: #2a2a2a;
+    --muted: #666;
+    --accent: #0645ad;
+    --line: #e5e5e5;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Georgia", "Times New Roman", serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.65;
+  }
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  header {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--line);
+  }
+  .photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    background: #eee;
+  }
+  h1 { font-size: 1.9rem; font-weight: 700; margin-bottom: 4px; }
+  .affiliation { color: var(--muted); font-size: 1.02rem; margin-bottom: 12px; }
+  .links { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.95rem; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  section { margin-top: 36px; }
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+    border-bottom: 2px solid var(--text);
+    display: inline-block;
+  }
+  .interests { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .interests li {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px 14px;
+    font-size: 0.92rem;
+    color: var(--muted);
+  }
+  .edu-item { margin-bottom: 10px; }
+  .edu-item .years { color: var(--muted); font-size: 0.92rem; }
+  footer {
+    margin-top: 56px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  @media (max-width: 600px) {
+    header { flex-direction: column; align-items: center; text-align: center; }
+    .links { justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <img class="photo" src="photo.jpg" alt="Photo of Kaidi Xin">
+    <div>
+      <h1>Kaidi Xin</h1>
+      <p class="affiliation">
+        Undergraduate Student<br>
+        School of the Gifted Young, University of Science and Technology of China
+      </p>
+      <ul class="links">
+        <li><a href="mailto:xinkd0219@mail.ustc.edu.cn">Email</a></li>
+        <li><a href="https://github.com/candyxin0219">GitHub</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>
+      I am a third-year undergraduate student at the
+      <a href="https://sgy.ustc.edu.cn/">School of the Gifted Young</a>,
+      <a href="https://www.ustc.edu.cn/">University of Science and Technology of China (USTC)</a>,
+      majoring in Automation. My research interests lie in agent safety, alignment,
+      and reinforcement learning for large language models. I am broadly interested in
+      building reliable and trustworthy LLM-based agents.
+    </p>
+  </section>
+
+  <section>
+    <h2>Research Interests</h2>
+    <ul class="interests">
+      <li>Agent Safety</li>
+      <li>Alignment</li>
+      <li>Reinforcement Learning for LLMs</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu-item">
+      <p>B.Eng. in Automation (expected), University of Science and Technology of China <span class="years">(Sep 2024 – Jun 2028)</span></p>
+    </div>
+  </section>
+
+  <footer>
+    Last updated: Dec 2026.
+  </footer>
+
+</div>
+</body>
+</html>
